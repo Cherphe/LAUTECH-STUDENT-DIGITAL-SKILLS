@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LAUTECH | Student Registration Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-content">
+      <img src="IMG_0270.jpeg" alt="LAUTECH Logo" class="logo">
+      <div>
+        <h1>Ladoke Akintola University of Technology</h1>
+        <p class="subtitle">Student Digital Skills Registration Portal</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- REGISTRATION FORM -->
+    <section class="card">
+      <h2>Student Registration Form</h2>
+
+      <form id="studentForm">
+
+        <div class="form-group">
+          <label for="matric">Matriculation Number</label>
+          <input type="text" id="matric" placeholder="Enter Your Matric Number" required>
+        </div>
+
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter Your Full name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Enter Your Email Address" required>
+        </div>
+
+        <div class="form-group">
+          <label for="department">Department</label>
+          <select id="department" required>
+            <option value="">-- Select Department --</option>
+            <option>Computer Science</option>
+            <option>Cybersecurity</option>
+            <option>Information Systems</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Gender</label>
+          <div class="inline">
+            <label><input type="radio" name="gender" required> Male</label>
+            <label><input type="radio" name="gender"> Female</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Skills</label>
+          <div class="inline">
+            <label><input type="checkbox"> HTML</label>
+            <label><input type="checkbox"> CSS</label>
+            <label><input type="checkbox"> Python</label>
+            <label><input type="checkbox"> UI/UX</label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-primary">
+          Register Student
+        </button>
+      </form>
+    </section>
+
+    <!-- REGISTERED STUDENTS -->
+    <section class="card">
+      <h2>Registered Students</h2>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Matric No</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Department</th>
+              <th>Gender</th>
+              <th>Skills</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>LAU/2023/0012</td>
+              <td>Aisha Bello</td>
+              <td>aisha@gmail.com</td>
+              <td>Computer Science</td>
+              <td>Female</td>
+              <td>HTML, CSS</td>
+            </tr>
+            <tr>
+              <td>LAU/2023/0045</td>
+              <td>John Ojo</td>
+              <td>john@gmail.com</td>
+              <td>Cybersecurity</td>
+              <td>Male</td>
+              <td>Python</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>&copy; 2025 HackShield</p>
+    <small>All Rights Reserved</small>
+  </footer>
+
+</body>
+</html>
